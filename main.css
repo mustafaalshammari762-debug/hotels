@@ -1,0 +1,596 @@
+/* tittle */
+
+
+/* main body */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    font-size: 10px;
+}
+img,
+video {
+  max-width: 100%;
+  height: auto;
+}
+/* section1 */
+.section1{
+  position: relative;
+  width: 100%;
+  height: 100vh;
+}
+.start-image{
+    inset: 0;
+    background-image: url(/images/section1.png);
+    background-size: cover;
+    background-position: center;
+    position: absolute;
+    background-repeat: no-repeat;
+}
+.frame{
+  position: absolute;
+  top: 3%;
+  left: 3%;
+  right: 3%;
+  bottom: 3%;
+}
+.frame-image{
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+} 
+.main-content {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  text-align: center;
+}
+.main-content > h5{
+  font-family: "Libre Baskerville", serif;
+  font-size: 1.8rem;
+  font-weight: 400;
+  font-style: normal;
+  margin: 1rem;
+}
+.main-content > p{
+  font-family: "Libre Baskerville", serif;
+  font-size: 2.8rem;
+  font-weight: 400;
+  font-style: normal;
+  margin: 0.2rem;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+.main-content>p::after,
+.main-content>p::before{
+  content: "";
+  width: 14rem;
+  height: 1px;
+  background-color: #fff;
+  opacity: 1;
+}
+.main-content > h1{
+  font-family: "Playfair Display", serif;
+  font-size: 8.3rem;
+  font-weight: 400;
+  font-style: normal;
+  margin: 0.5rem;
+}
+.main-content > h1::first-letter , .main-content > h1 >span{
+  font-family: "Great Vibes", serif;
+  font-size: 13.1rem;
+  font-weight: 500;
+  font-style: normal;
+  padding-right: 1rem;
+}
+.main-content > button{
+  font-family: "Libre Baskerville", serif;
+  font-size: 1.3rem;
+  font-weight: 500;
+  font-style: normal;
+  color: #fff;
+  background-color: #b093a8;
+  margin: 2rem;
+  padding: 1rem 2rem;
+}
+
+/* section2 */
+.section2 {
+  background-color: #6f356f;
+  padding: 12rem 2rem;
+  color: #f5efe6;
+}
+
+.features-container {
+  max-width: 110rem;
+  margin: auto;
+  text-align: center;
+}
+
+.features-title {
+  font-family: "Playfair Display", serif;
+  font-size: 4.8rem;
+  font-weight: 400;
+  line-height: 1.3;
+  margin-bottom: 8rem;
+}
+
+.features-icons {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  gap: 6rem;
+  margin-bottom: 6rem;
+}
+.features-icons>.palm{
+  scale: 1.5;
+}
+.features-icons>.hotel{
+  scale: 2;
+}
+.features-icons img {
+  height: 11rem;
+  opacity: 0.85;
+}
+
+.features-text {
+  margin-top: 12rem;
+  font-family: "Georgia", serif;
+  font-size: 1.6rem;
+  line-height: 1.8;
+  color: #efe7dc;
+}
+
+/* section3 */
+.section3  {
+  padding: 8rem 10%;
+  background-color: #fff8ed;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 3.6rem;
+  margin-bottom: 5rem;
+  color: #3d2c5a;
+}
+
+.villa-cards {
+  display: flex;
+  gap: 3rem;
+  justify-content: center;
+}
+
+.villa-card {
+  background-color: #fff8ed;
+  border-radius: 2rem;
+  overflow: hidden;
+  width: 30rem;
+}
+
+.villa-card img {
+  width: 100%;
+  height: 35rem;
+  object-fit: cover;
+}
+
+.villa-info {
+  padding: 2rem;
+  text-align: center;
+}
+
+.villa-info>p {
+  font-size: 1.4rem;
+  color: #642b62;
+  margin: 0.5rem 0;
+}
+
+ .villa-info>.price {
+  font-size: 1.4rem;
+  display: block;
+  margin: 1rem 0;
+  font-weight: bold;
+  color: #642b62;
+}
+
+.villa-info>h3 {
+  font-size: 2rem;
+  margin-top: 1rem;
+  color: #642b62;
+}
+/* section4 */
+.section4 {
+  background-color: #fff8ed;
+  padding: 9.6rem 10%;
+}
+
+.showcase-container {
+  display: flex;
+  align-items: center;
+  gap: 6.4rem;
+}
+
+.showcase-image img {
+  width: 100%;
+  border-radius: 2.4rem;
+  right: 0;
+}
+
+.showcase-content {
+  max-width: 51.2rem;
+}
+.showcase-title {
+  font-size: 3.5rem;
+  color: #3d2c5a;
+  margin-bottom: 2.4rem;
+  line-height: 1.3;
+}
+
+.showcase-text {
+  text-align: center;
+  font-size: 1.6rem;
+  color: #7b2543;
+  line-height: 1.7;
+  margin-bottom: 3.2rem;
+}
+
+.showcase-room {
+  font-family: "Libre Baskerville", serif;
+  font-weight: 400;
+  text-align: center;
+  font-size: 4.5rem;
+  color: #7b2543;
+  margin: 2rem;
+}
+.title-line{
+  content: "";
+  width: 20rem;
+  height: 1px;
+  background-color: #642b62;
+  opacity: 1;
+  margin: 5rem 0 2rem 16rem;
+}
+/* section5 */
+.section5 {
+  background-color: #c3a3b6;
+  padding: 12rem 2rem;
+}
+
+.split-container {
+  max-width: 120rem;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8rem;
+}
+
+.split-item {
+  display: flex;
+  flex-direction: column;
+  gap: 2.4rem;
+}
+
+.split-item>img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+.caption {
+  font-family: "Georgia", serif;
+  font-size: 1.5rem;
+  line-height: 1.8;
+  color: #fff8ed;
+  text-align: center;
+  max-width: 42rem;
+  margin: 0 auto;
+}
+
+/* section6 */
+.section6 {
+  background-color: #fdf5e9;
+  padding: 10rem 2rem;
+}
+
+.offers-container {
+  max-width: 120rem;
+  margin: auto;
+  text-align: center;
+}
+
+.offers-title {
+  font-size: 3.6rem;
+  margin-bottom: 6rem;
+  color: #6b2d5c;
+}
+
+.offers-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8rem;
+}
+
+.offer img {
+  width: 18.8rem;
+  margin-bottom: 3rem;
+}
+
+.offer>h3 {
+  font-size: 3rem;
+  margin-bottom: 1.5rem;
+  color: #6b2d5c;
+}
+
+.offer>p {
+  font-size: 2rem;
+  line-height: 1.8;
+  color: #6b2d5c;
+  max-width: 28rem;
+  margin: auto;
+}
+
+/* section7 */
+.section7 {
+  background-color: #6b2d5c;
+  padding: 12rem 2rem;
+  color: #fff;
+}
+
+.testimonials-container {
+  max-width: 192rem;
+  margin: auto;
+  text-align: center;
+}
+
+.testimonials-title {
+  font-size: 4.5rem;
+  margin-bottom: 10rem;
+  font-weight: 400;
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 9.6rem;
+}
+
+.testimonial {
+  max-width: 48rem;
+  margin: auto;
+  text-align: left;
+}
+
+.testimonial .line {
+  display: block;
+  width: 15rem;
+  height: 1px;
+  background-color: #fff;
+  margin: 0 0 2.5rem 0;
+  opacity: 0.6;
+}
+
+.testimonial p {
+  font-size: 1.5rem;
+  line-height: 1.8;
+  margin-bottom: 4.8rem;
+  opacity: 0.9;
+}
+
+.testimonial h4 {
+  font-family: 'Great Vibes', serif;
+  font-size: 3.2rem;
+  font-weight: 400;
+}
+
+/* section8 */
+.section8 {
+  position: relative;
+  width: 100%;
+  height: 90vh;
+  overflow: hidden;
+}
+.showcase-video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+}
+.section8::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(92, 44, 92, 0.55);
+  z-index: 2;
+}
+.video-overlay {
+  position: relative;
+  z-index: 3;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #fff;
+  padding: 2rem;
+}
+.video-overlay h2 {
+  font-size: 4rem;
+  font-family: "Playfair Display", serif;
+  letter-spacing: 0.15rem;
+  margin-bottom: 1rem;
+}
+.video-overlay p {
+  font-size: 1.4rem;
+  font-family: "Montserrat", sans-serif;
+  opacity: 0.9;
+  max-width: 600px;
+}
+                                      /* tablet screen */
+@media (max-width: 1024px) {
+
+  html {
+    font-size: 9px;
+  }
+
+  /* section 1 */
+  .main-content > h1 {
+    font-size: 6.5rem;
+  }
+
+  .main-content > h1::first-letter,
+  .main-content > h1 > span {
+    font-size: 10rem;
+  }
+
+  /* section 2 */
+  .features-icons {
+    gap: 4rem;
+  }
+
+  /* section 3 */
+  .villa-cards {
+    gap: 2rem;
+  }
+
+  /* section 4 */
+  .showcase-container {
+    gap: 4rem;
+  }
+
+  .title-line {
+    margin-left: 0;
+  }
+
+  /* section 5 */
+  .split-container {
+    gap: 5rem;
+  }
+
+  /* section 6 */
+  .offers-grid {
+    gap: 5rem;
+  }
+
+  /* section 7 */
+  .testimonials-grid {
+    gap: 6rem;
+  }
+
+}
+                                    /* phone screen */
+@media (max-width: 768px) {
+
+html {
+font-size: 8px;
+}
+                                    
+section {
+padding-left: 2rem !important;
+padding-right: 2rem !important;
+}
+                                    
+/* section 1 */
+.main-content > h1 {
+font-size: 5rem;
+}
+                                    
+.main-content > h1::first-letter,
+.main-content > h1 > span {
+font-size: 7.5rem;
+}
+
+.main-content > p::before,
+.main-content > p::after {
+width: 6rem;
+}
+                                    
+/* section 2 */
+.features-icons {
+flex-wrap: wrap;
+gap: 3rem;
+}
+
+.features-title {
+font-size: 3.2rem;
+}
+                                    
+/* section 3 */
+.villa-cards {
+flex-direction: column;
+align-items: center;
+}
+                                    
+.villa-card {
+width: 100%;
+max-width: 36rem;
+}
+                                    
+/* section 4 */
+.showcase-container {
+flex-direction: column;
+text-align: center;
+}
+
+.showcase-content {
+max-width: 100%;
+}
+                                    
+.title-line {
+margin: 3rem auto;
+}
+                                    
+/* section 5 */
+.split-container {
+grid-template-columns: 1fr;
+gap: 4rem;
+}
+                                    
+.caption {
+text-align: center;
+}
+                                    
+/* section 6 */
+.offers-grid {
+grid-template-columns: 1fr;
+gap: 5rem;
+}
+                                    
+/* section 7 */
+.testimonials-grid {
+grid-template-columns: 1fr;
+gap: 5rem;
+}
+.testimonial {
+text-align: center;
+}
+                                    
+.testimonial .line {
+margin: 0 auto 2.5rem;
+}
+                                    
+/* section 8 */
+.section8 {
+height: 70vh;
+}
+                                    
+.video-overlay h2 {
+font-size: 2.8rem;
+}
+                                    
+.video-overlay p {
+font-size: 1.2rem;
+}
+                                    
+}
+                                    
